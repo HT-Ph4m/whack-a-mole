@@ -1,0 +1,20 @@
+{
+  "name": "whack-a-mole",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && tsc -p src/core && vite build",
+    "check": "node src/core/game.check.ts",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@vitejs/devtools": "^0.9.2",
+    "@vitejs/devtools-rolldown": "^0.9.2",
+    "@vitejs/devtools-vite": "^0.9.2",
+    "typescript": "~7.1.2",
+    "vite": "^8.4.5"
+  }
+}
